@@ -12,6 +12,26 @@
         };
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        Esc_combo {
+            bindings = <&kp ESC>;
+            key-positions = <0 10>;
+            layers = <0>;
+        };
+
+        DEL_Combo {
+            bindings = <&kp DELETE>;
+            key-positions = <9 8>;
+        };
+
+        Enter_Combo {
+            bindings = <&kp ENTER>;
+            key-positions = <18 19>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
