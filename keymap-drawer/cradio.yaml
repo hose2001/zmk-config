@@ -105,3 +105,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
+combos:
+- p: [0, 10]
+  k: Esc
+  l: [default]
+- p: [9, 8]
+  k: DELETE
+- p: [18, 19]
+  k: ENTER
