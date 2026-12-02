@@ -26,7 +26,7 @@
             key-positions = <9 8>;
         };
 
-        Enter_Combo {
+        EnterCombo {
             bindings = <&kp ENTER>;
             key-positions = <18 19>;
         };
