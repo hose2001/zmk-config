@@ -117,11 +117,11 @@ combos:
   k: LEFT SHIFT
 - p: [19, 29]
   k: RIGHT SHIFT
-- p: [20, 21]
-  k: LEFT CONTROL
-- p: [28, 29]
-  k: RIGHT CONTROL
 - p: [10, 11]
-  k: LEFT ALT
+  k: LEFT CONTROL
 - p: [19, 18]
+  k: RIGHT CONTROL
+- p: [20, 21]
+  k: RIGHT ALT
+- p: [28, 29]
   k: RIGHT ALT
