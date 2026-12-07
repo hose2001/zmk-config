@@ -371,8 +371,8 @@ rect.held, rect.combo.held {
 <text x="0" y="0" class="key tap layer-activator">raise</text>
 </a></g>
 <g class="combo combopos-0">
-<rect rx="6" ry="6" x="14" y="96" width="28" height="26" class="combo"/>
-<text x="28" y="109" class="combo tap">Esc</text>
+<rect rx="6" ry="6" x="42" y="51" width="28" height="26" class="combo"/>
+<text x="56" y="64" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-1">
 <rect rx="6" ry="6" x="602" y="51" width="28" height="26" class="combo"/>

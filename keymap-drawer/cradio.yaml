@@ -72,7 +72,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
 combos:
-- p: [0, 10]
+- p: [0, 1]
   k: Esc
   l: [default]
 - p: [9, 8]
