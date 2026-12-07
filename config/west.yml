@@ -1,13 +1,13 @@
 manifest:
   remotes:
     - name: zmkfirmware
-      url-base: https://github.com
+      url-base: https://github.com/zmkfirmware
     # dongle_display
     - name: englmaxi
-      url-base: https://github.com
+      url-base: https://github.com/englmaxi
     # nice_oled - nice_epaper - dongle_display!view - oled Adapter
     - name: mctechnology17
-      url-base: https://github.com
+      url-base: https://github.com/mctechnology17
     # KeyPeek
     - name: zzeneg
       url-base: https://github.com
