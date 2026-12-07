@@ -30,6 +30,26 @@
             bindings = <&kp ENTER>;
             key-positions = <18 19>;
         };
+
+        LShift {
+            bindings = <&kp LEFT_SHIFT>;
+            key-positions = <20 10>;
+        };
+
+        RShift {
+            bindings = <&kp RIGHT_SHIFT>;
+            key-positions = <19 29>;
+        };
+
+        LCtrl {
+            bindings = <&kp LEFT_CONTROL>;
+            key-positions = <20 21>;
+        };
+
+        RCtrl {
+            bindings = <&kp RIGHT_CONTROL>;
+            key-positions = <28 29>;
+        };
     };
 
     keymap {
