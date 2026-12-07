@@ -52,7 +52,7 @@
         };
 
         LAlt {
-            bindings = <&kp LEFT_ALT>;
+            bindings = <&kp RIGHT_ALT>;
             key-positions = <10 11>;
         };
 
