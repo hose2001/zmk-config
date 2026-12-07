@@ -51,7 +51,7 @@
             key-positions = <28 29>;
         };
 
-        LAlt {
+        RAlt {
             bindings = <&kp RIGHT_ALT>;
             key-positions = <10 11>;
         };
