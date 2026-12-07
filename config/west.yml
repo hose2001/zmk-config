@@ -1,13 +1,18 @@
 manifest:
   remotes:
     - name: zmkfirmware
-      url-base: https://github.com/zmkfirmware
+      url-base: https://github.com
     # dongle_display
     - name: englmaxi
-      url-base: https://github.com/englmaxi
+      url-base: https://github.com
     # nice_oled - nice_epaper - dongle_display!view - oled Adapter
     - name: mctechnology17
-      url-base: https://github.com/mctechnology17
+      url-base: https://github.com
+    # KeyPeek
+    - name: zzeneg
+      url-base: https://github.com
+    - name: srwi
+      url-base: https://github.com
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -29,5 +34,12 @@ manifest:
     - name: zmk-oled-adapter
       remote: mctechnology17
       revision: main
+    # KeyPeek Raw HID
+    - name: zmk-raw-hid
+      remote: zzeneg
+      revision: v0.3
+    - name: zmk-keypeek-layer-notifier
+      remote: srwi
+      revision: master
   self:
     path: config
