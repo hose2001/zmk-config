@@ -43,22 +43,22 @@
 
         LCtrl {
             bindings = <&kp LEFT_CONTROL>;
-            key-positions = <20 21>;
+            key-positions = <10 11>;
         };
 
         RCtrl {
             bindings = <&kp RIGHT_CONTROL>;
-            key-positions = <28 29>;
+            key-positions = <19 18>;
         };
 
         RAlt_left {
             bindings = <&kp RIGHT_ALT>;
-            key-positions = <10 11>;
+            key-positions = <20 21>;
         };
 
         RAlt_right {
             bindings = <&kp RIGHT_ALT>;
-            key-positions = <19 18>;
+            key-positions = <28 29>;
         };
     };
 
