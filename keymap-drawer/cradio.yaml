@@ -113,3 +113,11 @@ combos:
   k: DELETE
 - p: [18, 19]
   k: ENTER
+- p: [20, 10]
+  k: LEFT SHIFT
+- p: [19, 29]
+  k: RIGHT SHIFT
+- p: [20, 21]
+  k: LEFT CONTROL
+- p: [28, 29]
+  k: RIGHT CONTROL
