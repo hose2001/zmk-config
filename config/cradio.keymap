@@ -51,12 +51,12 @@
             key-positions = <28 29>;
         };
 
-        RAlt {
+        RAlt_left {
             bindings = <&kp RIGHT_ALT>;
             key-positions = <10 11>;
         };
 
-        RAlt {
+        RAlt_right {
             bindings = <&kp RIGHT_ALT>;
             key-positions = <19 18>;
         };
